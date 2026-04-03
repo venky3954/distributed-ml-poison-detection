@@ -46,10 +46,8 @@ In distributed machine learning systems, malicious or corrupted data from worker
 
 ```
 src/
- ├── server/
+ ├── centerserver/
  ├── workers/
- ├── models/
- └── utils/
 ```
 
 ---
